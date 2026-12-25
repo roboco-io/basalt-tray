@@ -1,0 +1,13 @@
+{
+  "url": "http://127.0.0.1:8080",
+  "start": {
+    "file": "C:\\basalt\\bin\\basalt.exe",
+    "args": "serve --config basalt_config.json",
+    "workingDirectory": "C:\\basalt"
+  },
+  "stop": {
+    "file": "taskkill.exe",
+    "args": "/IM basalt.exe /T /F"
+  },
+  "logs": "C:\\basalt\\logs"
+}
